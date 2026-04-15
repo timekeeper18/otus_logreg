@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "otus-logreg"
+version = "0.1.0"
+description = ""
+authors = ["akhmadiev <akhmadiev@tax-monitor.ru>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+numpy = "^2.4.4"
+scipy = "^1.17.1"
+matplotlib = "^3.10.8"
+scikit-learn = "^1.8.0"
+pandas = "^3.0.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
